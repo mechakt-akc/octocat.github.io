@@ -299,3 +299,5 @@ test_plan:
 agent_communication:
   - agent: "main"
     message: "MVP implementation complete. All core features implemented: calendar view, shift list, add/edit/delete shifts. Backend CRUD operations tested with curl. Frontend verified with screenshots. Ready for backend testing agent to verify remaining endpoints."
+  - agent: "testing"
+    message: "✅ BACKEND TESTING COMPLETE: All 7 core API endpoints tested and working correctly. All CRUD operations (GET all, GET by ID, POST create, PUT update, DELETE) functional. Additional endpoints (get by date, get by month) also working. MongoDB ObjectID handling proper. Created/updated timestamps working. Only minor issue: error handling returns 400 instead of 404 for non-existent IDs but functionality is correct. Backend API fully operational."
