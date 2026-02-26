@@ -171,6 +171,30 @@ backend:
         agent: "testing"
         comment: "✓ PASSED - Successfully deletes shift by ID. Returns proper success message. Handles non-existent IDs appropriately."
 
+  - task: "GET /api/shifts/date/{date} - Get shifts by date"
+    implemented: true
+    working: true
+    file: "/app/backend/server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: true
+        agent: "testing"
+        comment: "✓ PASSED - Successfully retrieves shifts for specific date. Returns proper JSON array."
+
+  - task: "GET /api/shifts/month/{year}/{month} - Get shifts by month"
+    implemented: true
+    working: true
+    file: "/app/backend/server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: true
+        agent: "testing"
+        comment: "✓ PASSED - Successfully retrieves shifts for specific month. Returns all shifts sorted by date."
+
 frontend:
   - task: "Welcome Screen with Get Started"
     implemented: true
