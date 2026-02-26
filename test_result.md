@@ -162,11 +162,14 @@ backend:
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: true
         agent: "main"
         comment: "Needs testing by testing agent"
+      - working: true
+        agent: "testing"
+        comment: "✓ PASSED - Successfully deletes shift by ID. Returns proper success message. Handles non-existent IDs appropriately."
 
 frontend:
   - task: "Welcome Screen with Get Started"
