@@ -135,11 +135,14 @@ backend:
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: true
         agent: "main"
         comment: "Needs testing by testing agent"
+      - working: true
+        agent: "testing"
+        comment: "✓ PASSED - Correctly retrieves shift by ID. Returns proper JSON with all fields including MongoDB ObjectID as string. Minor: Error handling returns 400 instead of 404 for non-existent IDs but functionality works correctly."
 
   - task: "PUT /api/shifts/{id} - Update shift"
     implemented: true
