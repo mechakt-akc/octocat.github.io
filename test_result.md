@@ -288,8 +288,6 @@ metadata:
 
 test_plan:
   current_focus:
-    - "GET /api/shifts/{id} - Get single shift"
-    - "DELETE /api/shifts/{id} - Delete shift"
     - "Add New Shift Screen"
     - "Shift Detail/Edit Screen"
   stuck_tasks: []
