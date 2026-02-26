@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import {
   View,
   Text,
@@ -11,7 +11,11 @@ import { Ionicons } from '@expo/vector-icons';
 import { useShiftStore } from '../../store/shiftStore';
 
 export default function ProfileScreen() {
-  const { shifts } = useShiftStore();
+  const { shifts, fetchShifts } = useShiftStore();
+
+  useEffect(() => {
+    fetchShifts();
+  }, []);
 
   const stats = {
     total: shifts.length,
